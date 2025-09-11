@@ -1,10 +1,7 @@
-Project: midi-player
-Authors: David Barnes and Michael Kölling
 
-This project is part of the material for the book
 
-   Objects First with Java - A Practical Introduction using BlueJ
-   Seventh edition
-   David J. Barnes and Michael Kölling
+41.
 
-It is discussed in chapter 3.
+43. Yes, you can play the tune as many times as you want to by SimpleTune object to playTune.
+
+45. tune.getNotes() is an external method that belongs to the simpleTune class, and addNoteToTrack(noteValue, track, tick, duration); is an internal method call.
