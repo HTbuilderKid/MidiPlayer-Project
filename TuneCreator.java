@@ -25,18 +25,26 @@ public class TuneCreator
     }
 
     /**
-     * 
-     *
+     * Creates a new tune in SimpleTune which then gets
+     * played in MidiPlayer
      */
     public void CreateAndPlay()
     {
         SimpleTune tune = new SimpleTune();
-        tune.addNote("C", 10);
-        tune.addNote("A", 10);
-        tune.addNote("C", 10);
-        tune.addNote("E", 10);
-        tune.addNote("A", 10);
-        tune.addNote("D", 10);
+        tune.addNote("F4", 5);
+        tune.addNote("F4", 5);
+        tune.addNote("F4", 5);
+        tune.addNote("G#4", 5);
+        tune.addNote("F4", 5);
+        tune.addNote("D#4", 5);
+        tune.addNote("C#4", 5);
+        tune.addNote("F4", 5);
+        tune.addNote("F4", 5);
+        tune.addNote("F4", 5);
+        tune.addNote("G#4", 5);
+        tune.addNote("F4", 5);
+        tune.addNote("D#4", 5);
+        tune.addNote("C#4", 5);
         player.playTune(tune);
     }
 }
